@@ -39,7 +39,7 @@ jobs:
             gems-${{ runner.os }}-${{ steps.runner-image.outputs.os }}-ruby4.0-postgres-
 
       - name: Install libvips
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: libvips42t64
           version: 1
@@ -88,7 +88,7 @@ jobs:
             gems-${{ runner.os }}-${{ steps.runner-image.outputs.os }}-ruby4.0-mysql-
 
       - name: Install libvips and MySQL client library
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: libvips42t64 libmysqlclient-dev
           version: 1
@@ -196,7 +196,7 @@ jobs:
             gems-${{ runner.os }}-${{ steps.runner-image.outputs.os }}-ruby4.0-postgres-
 
       - name: Install libvips
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: libvips42t64
           version: 1
@@ -346,7 +346,7 @@ jobs:
             gems-${{ runner.os }}-${{ steps.runner-image.outputs.os }}-ruby4.0-mysql-
 
       - name: Install libvips and MySQL client library
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: libvips42t64 libmysqlclient-dev
           version: 1
